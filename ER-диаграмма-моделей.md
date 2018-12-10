@@ -1,1 +1,1 @@
-![ER-diagram](https://drive.google.com/file/d/1U7xFfHYSiPBuzBZvSdF5ZsLgf_DCS5N9/view?usp=sharing)
+![ER-diagram](https://github.com/pashex/test_guru/blob/5dc9326865b316bffcc36b9eb07c569bbe3d712f/tmp/models.png)
